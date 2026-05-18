@@ -1,0 +1,30 @@
+[versions]
+bouncycastle = "1.83"
+junit = "6.0.3"
+jspecify = "1.0.0"
+lombok = "1.18.42"
+mapstruct = "1.6.3"
+mybatis-flex = "1.11.6"
+spring-boot = "4.0.6"
+
+[libraries]
+bcpkix-jdk18on = { module = "org.bouncycastle:bcpkix-jdk18on", version.ref = "bouncycastle" }
+bcprov-jdk18on = { module = "org.bouncycastle:bcprov-jdk18on", version.ref = "bouncycastle" }
+
+junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter" }
+junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+
+jspecify = { module = "org.jspecify:jspecify", version.ref = "jspecify" }
+
+lombok = { module = "org.projectlombok:lombok", version.ref = "lombok" }
+
+mapstruct = { module = "org.mapstruct:mapstruct", version.ref = "mapstruct" }
+mapstruct-processor = { module = "org.mapstruct:mapstruct-processor", version.ref = "mapstruct" }
+
+mybatis-flex-dependencies = { module = "com.mybatis-flex:mybatis-flex-dependencies", version.ref = "mybatis-flex" }
+mybatis-flex-processor = { module = "com.mybatis-flex:mybatis-flex-processor", version.ref = "mybatis-flex" }
+
+spring-boot-dependencies = { module = "org.springframework.boot:spring-boot-dependencies", version.ref = "spring-boot" }
+[plugins]
+spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
